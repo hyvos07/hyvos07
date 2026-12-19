@@ -17,10 +17,6 @@
     <b>Welcome to my GitHub!</b> I'm Daniel Liman, also known as Hyvos, a software engineer and Computer Science student at the University of Indonesia. I focus on building web applications and mobile apps, with a curiosity for Data Science, AI, and DevOps. I like building things that make systems smarter and work easier.
 </p>
 
-<p align="center">
-    Right now I'm an Application Developer Intern at <a href="https://bca.co.id/">Bank Central Asia</a>, Vice Director of the Mobile Development SIG at <a href="https://ristek.cs.ui.ac.id/">RISTEK Fasilkom UI</a>, and a Teaching Assistant at <a href="https://cs.ui.ac.id/">Fasilkom UI</a>.
-</p>
-
 <br>
 
 <div align="center">
@@ -76,13 +72,12 @@
 <h2 align="center">Connect with Me!</h2>
 
 <p align="center">
-    See my projects and writing at <a href="https://dnlmn.dev"><b>dnlmn.dev</b></a>, or find me here:
+    Visit my website at <a href="https://dnlmn.dev"><b>dnlmn.dev</b></a>, or connect with me here:
 </p>
 
-<p align="center">
-    <a href="https://dnlmn.dev"><img src="./assets/social/website.svg" alt="Website" title="Website" width="30" height="30"/></a> &nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/danielliman"><img src="./assets/social/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="30" height="30"/></a> &nbsp;&nbsp;
-    <a href="https://www.instagram.com/daniel.liman07"><img src="./assets/social/instagram.svg" alt="Instagram" title="Instagram" width="30" height="30"/></a> &nbsp;&nbsp;
-    <a href="https://docs.google.com/document/d/10mnUjUjKWp9L2lqlMg3ukI3YosSuUOoIwBpSsa4VICA"><img src="./assets/social/resume.svg" alt="Resume" title="Resume" width="30" height="30"/></a> &nbsp;&nbsp;
-    <a href="mailto:hey@dnlmn.dev"><img src="./assets/social/email.svg" alt="Email" title="Email" width="30" height="30"/></a>
-</p>
+<div align="center" style="padding-top: 30px;">
+
+[<img align="center" src="https://static.licdn.com/aero-v1/sc/h/akt4ae504epesldzj74dzred8" alt="LinkedIn" height="32"/>](https://www.linkedin.com/in/danielliman) &nbsp;
+[<img align="center" src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original" alt="Instagram" height="30"/>](https://www.instagram.com/daniel.liman07) &nbsp;
+
+</div>
