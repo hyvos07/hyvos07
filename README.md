@@ -4,6 +4,9 @@
     <img src="./assets/banner-light.svg" alt="Hi, I'm Daniel Liman. Software engineer in Jakarta, Indonesia, building web applications and mobile apps." width="100%"/>
 </picture>
 
+<br>
+<br>
+
 <!-- Badges -->
 <p align="center">
     <img src="https://img.shields.io/badge/Jakarta,_Indonesia-665f7c?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Based in Jakarta, Indonesia"/>
@@ -67,12 +70,13 @@
 <p align="center">... and many more!</p>
 
 <br>
+<br>
 
 <!-- Links -->
-<h2 align="center">Connect with Me!</h2>
+<h3 align="center">Connect with Me!</h3>
 
 <p align="center">
-    Visit my website at <a href="https://dnlmn.dev"><b>dnlmn.dev</b></a>, or connect with me here:
+    Visit my website at <a href="https://dnlmn.dev"><b>dnlmn.dev</b></a>,<br>or connect with me here:
 </p>
 
 <div align="center" style="padding-top: 30px;">
